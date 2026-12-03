@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusHub | Digital Notice Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <aside class="sidebar">
+            <h2 class="logo">Campus<span>Hub.</span></h2>
+
+            <p class="menu-label">MAIN MENU</p>
+            <button class="nav active">▦ Dashboard</button>
+            <button class="nav" data-filter="Academic">▤ Academic Notices</button>
+            <button class="nav" data-filter="Events">◷ College Events</button>
+            <button class="nav" data-filter="Important">⚑ Important Updates</button>
+
+            <p class="menu-label">MANAGEMENT</p>
+            <button class="nav" id="addBtn">＋ Add Announcement</button>
+            <button class="nav" id="themeBtn">◐ Change Theme</button>
+
+            <div class="sidebar-bottom">
+
+
+                © 2027 CampusHub<br> Smart Campus Experience
+            </div>
+        </aside>
+
+        <main class="main">
+
+            <header class="topbar">
+                <div>
+                    <h1>Campus Dashboard 👋</h1>
+                    <p>Welcome back! Stay updated with your campus.</p>
+                </div>
+
+                <div class="actions">
+                    <button class="btn secondary" id="themeTop">◐ Theme</button>
+                    <button class="btn primary" id="newNotice">＋ New Notice</button>
+                </div>
+            </header>
+
+            <section class="stats">
+                <div class="stat">
+                    <small>Total Notices</small>
+                    <h2 id="total">0</h2>
+                    <p>Published announcements</p>
+                </div>
+
+                <div class="stat">
+                    <small>Upcoming Events</small>
+                    <h2 id="eventsCount">0</h2>
+                    <p>Campus activities</p>
+                </div>
+
+                <div class="stat">
+                    <small>Important Notices</small>
+                    <h2 id="important">0</h2>
+                    <p>Priority updates</p>
+                </div>
+
+                <div class="stat">
+                    <small>Categories</small>
+                    <h2>04</h2>
+                    <p>Organized information</p>
+                </div>
+            </section>
+
+            <div class="section-title">
+                <h2>Latest Announcements</h2>
+                <span>● LIVE CAMPUS UPDATES</span>
+            </div>
+
+            <div class="content">
+
+                <section>
+                    <input class="search" id="search" placeholder="⌕ Search notices, events, announcements...">
+
+                    <div class="filters">
+                        <button class="filter active" data-filter="All">All Notices</button>
+                        <button class="filter" data-filter="Academic">Academic</button>
+                        <button class="filter" data-filter="Events">Events</button>
+                        <button class="filter" data-filter="Important">Important</button>
+                        <button class="filter" data-filter="General">General</button>
+                    </div>
+
+                    <div class="notice-list" id="noticeList"></div>
+                </section>
+
+                <aside>
+                    <div class="panel">
+                        <div class="section-title">
+                            <h2>Upcoming Events</h2>
+                        </div>
+                        <div id="eventList"></div>
+                    </div>
+
+                    <div class="panel bulletin">
+                        <h3>📢 Campus Bulletin</h3>
+                        <p>
+                            Stay informed. Check announcements regularly for academic updates, upcoming activities and important college information.
+                        </p>
+                    </div>
+                </aside>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- Add Notice Modal -->
+    <div class="modal" id="modal">
+        <div class="modal-box">
+            <span class="close" id="closeModal">✕</span>
+            <h2>Create Announcement</h2>
+
+            <input id="title" placeholder="Notice title">
+
+            <textarea id="description" placeholder="Write announcement details..."></textarea>
+
+            <select id="category">
+      <option>Academic</option>
+      <option>Events</option>
+      <option>Important</option>
+      <option>General</option>
+    </select>
+
+            <input id="date" type="date">
+
+            <div class="modal-actions">
+                <button class="btn secondary" id="cancelBtn">Cancel</button>
+                <button class="btn primary" id="publishBtn">Publish Notice</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
