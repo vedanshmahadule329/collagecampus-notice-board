@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎓 Digital Campus Notice Board
 
 A modern, responsive and interactive Digital Campus Notice Board designed to simplify college communication.
@@ -82,3 +83,6 @@ If you like this project, give this repository a star on GitHub!
 
 ---
 Made with ❤️ using HTML, CSS and JavaScript.
+=======
+# collagecampus-notice-board
+>>>>>>> 23e755a9fa771844223c209494597470c844c153
